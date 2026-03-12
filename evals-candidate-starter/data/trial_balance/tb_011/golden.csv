@@ -1,0 +1,56 @@
+account_number,account_description,ending_balance
+1000,Cash and Cash Equivalents,185000
+1010,Petty Cash,500
+1020,Short-Term Investments,75000
+1100,Accounts Receivable,142000
+1110,Allowance for Doubtful Accounts,-8500
+1200,Inventory - Raw Materials,95000
+1210,Inventory - Finished Goods,68000
+1300,Prepaid Insurance,12000
+1310,Prepaid Rent,24000
+1400,Land,250000
+1500,Buildings,480000
+1510,Accumulated Depreciation - Buildings,-96000
+1600,Equipment,320000
+1610,Accumulated Depreciation - Equipment,-128000
+1700,Vehicles,85000
+1710,Accumulated Depreciation - Vehicles,-34000
+1800,Furniture and Fixtures,45000
+1810,Accumulated Depreciation - Furniture,-13500
+2000,Accounts Payable,-98000
+2010,Accrued Wages Payable,-42000
+2020,Accrued Interest Payable,-7500
+2030,Sales Tax Payable,-15000
+2100,Unearned Revenue,-35000
+2200,Notes Payable - Current,-50000
+2300,Notes Payable - Long Term,-200000
+2400,Bonds Payable,-150000
+3000,Common Stock,-100000
+3010,Additional Paid-in Capital,-150000
+3020,Retained Earnings,-841000
+3030,Treasury Stock,25000
+3040,Dividends,40000
+4000,Sales Revenue,-850000
+4010,Service Revenue,-125000
+4020,Interest Revenue,-8500
+4030,Rental Revenue,-36000
+4040,Gain on Sale of Assets,-12000
+4050,Sales Returns and Allowances,45000
+4060,Sales Discounts,18000
+5000,Cost of Goods Sold - Materials,340000
+5010,Cost of Goods Sold - Labor,185000
+5020,Cost of Goods Sold - Overhead,95000
+5030,Freight In,12000
+5040,Purchase Discounts,-8000
+6000,Salaries and Wages Expense,210000
+6010,Rent Expense,48000
+6020,Utilities Expense,18000
+6030,Insurance Expense,15000
+6040,Depreciation Expense,54000
+6050,Amortization Expense,8000
+6060,Office Supplies Expense,6500
+6070,Advertising Expense,22000
+6080,Travel Expense,14000
+6090,Legal and Professional Fees,28000
+6100,Repairs and Maintenance,11000
+7000,Interest Expense,32000

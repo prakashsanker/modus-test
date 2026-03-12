@@ -1,0 +1,24 @@
+Account,Description,Amount
+,,--- Current Assets ---
+1000,Cash,50000
+1100,Accounts Receivable,35000
+1200,Prepaid Insurance,5000
+,,Subtotal Current Assets: 90000
+,,--- Liabilities ---
+2000,Accounts Payable,-25000
+2100,Accrued Expenses,-10000
+,,Subtotal Liabilities: -35000
+,,--- Equity ---
+3000,Common Stock,-30000
+3100,Retained Earnings,-25000
+,,Subtotal Equity: -55000
+,,--- Revenue ---
+4000,Service Revenue,-60000
+4100,Interest Income,-2000
+,,Subtotal Revenue: -62000
+,,--- Expenses ---
+5000,Salaries Expense,45000
+5100,Rent Expense,12000
+5200,Utilities Expense,5000
+,,Subtotal Expenses: 62000
+,,=== TOTAL: 0 ===

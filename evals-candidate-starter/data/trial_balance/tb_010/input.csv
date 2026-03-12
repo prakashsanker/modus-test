@@ -1,0 +1,9 @@
+Acct,Name,Debit,Credit
+1000,Cash,45000,0
+1100,Accounts Receivable,20000,20000
+1200,Inventory,30000,0
+2000,Accounts Payable,0,25000
+2100,Unearned Revenue,5000,5000
+3000,Owner's Equity,0,50000
+4000,Sales Revenue,0,35000
+5000,Operating Expenses,35000,0

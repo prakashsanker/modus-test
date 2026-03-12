@@ -1,0 +1,16 @@
+ACME Corporation,,
+Trial Balance Report,,
+As of December 31 2024,,
+,,
+Account,Description,Balance
+1000,Cash,40000
+1100,Accounts Receivable,25000
+2000,Accounts Payable,-18000
+2100,Notes Payable,-22000
+3000,Common Stock,-35000
+4000,Service Revenue,-50000
+5000,Salaries Expense,38000
+5100,Rent Expense,22000
+,,
+Note: This report is unaudited,,
+Prepared by: J. Smith CPA,,
