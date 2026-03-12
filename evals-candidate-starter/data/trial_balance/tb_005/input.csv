@@ -1,0 +1,9 @@
+Acct #,Account Name,Dr,Cr
+1000,Cash,40000.0,
+1100,Accounts Receivable,25000.0,
+2000,Accounts Payable,,15000.0
+2100,Notes Payable,,10000.0
+3000,Common Stock,,20000.0
+4000,Revenue,,50000.0
+5000,Salaries Expense,25000.0,
+5100,Rent Expense,5000.0,

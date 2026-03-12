@@ -1,0 +1,13 @@
+Asset Tag,Name,Classification,In Service,Cost,Useful Life,Accum Depr,Monthly Depr,Net Book Value
+A001,Standing Desks,Furniture,2024-01-05,6000,7,857.14,71.43,5142.86
+A002,Monitor Arms,Furniture,2024-01-05,1200,5,240.0,20.0,960.0
+A003,Laptops,IT Equipment,2024-02-10,18000,3,6000.0,500.0,12000.0
+A004,Docking Stations,IT Equipment,2024-02-10,2400,3,800.0,66.67,1600.0
+A005,Printer,IT Equipment,2024-03-15,3500,5,700.0,58.33,2800.0
+A006,Scanner,IT Equipment,2024-03-15,1800,5,360.0,30.0,1440.0
+A007,Conference Phone,Telecom,2024-04-01,800,5,160.0,13.33,640.0
+A008,Webcams,IT Equipment,2024-04-01,1500,3,500.0,41.67,1000.0
+A009,Keyboards,IT Equipment,2024-05-01,600,3,200.0,16.67,400.0
+A010,Mice,IT Equipment,2024-05-01,200,3,66.67,5.56,133.33
+A011,Headsets,IT Equipment,2024-06-01,900,3,300.0,25.0,600.0
+A012,Cable Management,Office Supplies,2024-06-01,350,3,116.67,9.72,233.33

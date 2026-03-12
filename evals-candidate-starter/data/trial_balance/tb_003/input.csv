@@ -1,0 +1,12 @@
+GL Account,GL Description,Period End Bal
+100,Checking Account,125000
+110,Savings Account,75000
+200,Trade Payables,-45000
+300,Retained Earnings,-100000
+400,Sales Revenue,-250000
+500,Cost of Goods,85000
+510,Labor Costs,62000
+520,Materials,28000
+600,Office Supplies,5000
+610,Insurance,8000
+620,Depreciation,7000

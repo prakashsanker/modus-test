@@ -1,0 +1,19 @@
+A,B,C,D,E
+ACME Corp Fixed Assets,,,,
+,,,,
+Property & Equipment Schedule,,,,
+Fiscal Year 2024,,,,
+,,,,
+ID,Description,Class,Date,Cost
+001,Executive Desk,Furniture,2024-01-15,2500
+002,Ergonomic Chair,Furniture,2024-01-15,1200
+003,Desktop Computer,Equipment,2024-02-01,3500
+004,Software License,Software,2024-02-01,5000
+005,Delivery Van,Vehicles,2024-03-10,45000
+006,Warehouse Shelving,Warehouse,2024-04-01,8000
+007,Forklift,Vehicles,2024-05-15,32000
+008,Pallet Jack,Equipment,2024-06-01,2500
+009,Loading Dock,Building,2024-07-01,15000
+010,Security System,Security,2024-08-01,12000
+,,,,
+TOTAL,,,,126700

@@ -1,0 +1,15 @@
+Col1,Col2,Col3
+ACME Corporation,,
+Trial Balance,,
+"As of December 31, 2024",,
+,,
+Account,Description,Ending Balance
+1000,Cash,80000
+1100,Receivables,45000
+2000,Payables,-35000
+3000,Equity,-60000
+4000,Revenue,-95000
+5000,Salaries,52000
+5100,Rent,13000
+,,
+Total,,0

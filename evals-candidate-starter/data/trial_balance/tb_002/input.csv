@@ -1,0 +1,13 @@
+Acct,Description,Department,Balance
+1000,Cash,Admin,15000
+1000,Cash,Sales,25000
+1000,Cash,Operations,10000
+1100,AR,Sales,42000
+2000,AP,Admin,-18000
+2000,AP,Operations,-12000
+3000,Equity,,-50000
+4000,Revenue,Product,-45000
+4000,Revenue,Services,-30000
+5000,Wages,Admin,22000
+5000,Wages,Sales,28000
+5000,Wages,Ops,13000
